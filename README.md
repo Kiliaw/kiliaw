@@ -18,7 +18,7 @@
 
 
 
- int w mee nowwww !! <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/0c878f52-4480-4398-8930-d62c26317c71" />
+ <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/0c878f52-4480-4398-8930-d62c26317c71" />
 
 
  
@@ -30,8 +30,7 @@
 
 
      
-
-   i dont bite <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/174bc287-2e5f-4464-a0f3-6bc461723415" />
+ <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/174bc287-2e5f-4464-a0f3-6bc461723415" />
 
 
 
