@@ -25,7 +25,7 @@ ${\color{#b9d9e6}𝐜+𝐡}$ ${\color{#a5f3fc}𝐚𝐥𝐰𝐚𝐲𝐬!}$
 <!-- PAWS HOLDING THE VISITOR COUNTER: keep these three on one line so they touch -->
 <p align="center">
 
-<img width="75" height="75" align="center" alt="400b40e3-884a-4308-8b1d-0583313e6c92" src="https://github.com/user-attachments/assets/94ca9ab0-153a-4844-b48c-445a54bffcda" /><img src="https://komarev.com/ghpvc/?username=kiliaw&color=e58fb1&style=for-the-badge&label=visitors" align="center" alt="visitors"><img width="75" height="75" align="center" alt="8da21028-5590-4380-8d66-0aa19089690a" src="https://github.com/user-attachments/assets/110c2a00-bb08-484d-bcab-0d8a94f492b7" />
+<img width="75" height="75" align="center" alt="400b40e3-884a-4308-8b1d-0583313e6c92" src="https://github.com/user-attachments/assets/94ca9ab0-153a-4844-b48c-445a54bffcda" /><img src="https://komarev.com/ghpvc/?username=kiliaw&color=e58fb1&style=for-the-badge&label=cuties" align="center" alt="visitors"><img width="75" height="75" align="center" alt="8da21028-5590-4380-8d66-0aa19089690a" src="https://github.com/user-attachments/assets/110c2a00-bb08-484d-bcab-0d8a94f492b7" />
 </p>
 
 <br clear="all">
