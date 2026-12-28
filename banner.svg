@@ -1,0 +1,23 @@
+<svg width="1260" height="300" viewBox="0 0 1260 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pink-aqua" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFC1E3"/>
+      <stop offset="100%" stop-color="#A5F3FC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1260" height="300" fill="#1E2C41"/>
+
+  <g text-anchor="middle"
+     fill="url(#pink-aqua)"
+     stroke="#111A28"
+     stroke-width="3"
+     paint-order="stroke"
+     font-family="Impact, DejaVu Sans, sans-serif"
+     font-weight="900"
+     letter-spacing="4">
+    <text x="630" y="70" font-size="44">Kiliaw / kiwi ' so827.</text>
+    <text x="630" y="150" font-size="44">big starwars and cult of the lamb fan</text>
+    <text x="630" y="230" font-size="44">c+h always !</text>
+  </g>
+</svg>
